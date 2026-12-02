@@ -28,3 +28,9 @@ variable "subnet_ids" {
     default = [ "subnet-093b811599c9885f9","subnet-0c88e7bfd255daef0", "subnet-02159a0b74793687b" ]
   
 }
+
+variable "vpc_id" {
+  type = string
+  description = "vpc id"
+  default = "vpc-03216bc041c0f9162"
+}

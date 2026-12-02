@@ -44,6 +44,7 @@ resource "aws_autoscaling_group" "honest_app_asg" {
   min_size                  = 3
   desired_capacity          = 3
   vpc_zone_identifier       = var.subnet_ids
+  target_group_arns = [aws_lb_target_group.honest_tg.arn]
 
   launch_template {
     id      = aws_launch_template.honest_app_ha.id
